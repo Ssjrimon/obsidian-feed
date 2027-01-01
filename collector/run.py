@@ -111,7 +111,7 @@ def two_sent(t):
     s = re.split(r"(?<=[.!?])\s+", t); out = " ".join(s[:2]); return out[:400]
 def norm_title(t): return re.sub(r"[^a-z0-9 ]","",t.lower())
 
-def fetch_rss(item):
+def _fetch_rss(item):
     name,url = item; out=[]; last_err=None
     # Retry: Google News and some hosts return 503/empty under load; ReliefWeb blocks non-browser UAs.
     attempts = 3 if (name.startswith("GN:") or "reliefweb" in url or "news.google.com" in url or "mercopress" in url) else 2
@@ -181,6 +181,41 @@ def fetch_rss(item):
                 time.sleep(delay); continue
             return name, [], last_err
     return name, out, last_err
+
+IDENTIFIED_UA = dict(UA, **{"User-Agent": "OBSIDIAN-OSINT-feed/1.0 (+https://github.com/Ssjrimon/obsidian-feed)"})
+IDENTIFIED_FIRST = {"The Guardian", "BleepingComputer", "ReliefWeb", "ReliefWeb Headlines"}
+
+def fetch_rss(item):
+    name,url=item
+    # These publishers served their public RSS to an identifying client on 2027-01-01.
+    if name in IDENTIFIED_FIRST:
+        try:
+            headers=IDENTIFIED_UA
+            urls=[url]
+            if name=="ReliefWeb Headlines":
+                urls.append("https://reliefweb.int/updates/rss.xml?view=headlines")
+            for candidate in urls:
+                r=requests.get(candidate,headers=headers,timeout=20)
+                if r.status_code!=200: continue
+                f=feedparser.parse(r.content)
+                if not f.get("version") or not f.entries: continue
+                out=[]
+                for e in f.entries[:60]:
+                    tp=e.get("published_parsed") or e.get("updated_parsed")
+                    ts=calendar.timegm(tp) if tp else NOW
+                    out.append({"title":strip(e.get("title")),"summary":strip(e.get("summary") or e.get("description")),
+                                "link":clean_url(e.get("link","")),"ts":ts,"source":name})
+                return name,out,None
+        except requests.RequestException:
+            pass
+    n,items,err=_fetch_rss(item)
+    if not items and err is None:
+        try:
+            r=requests.get(url,headers=UA,timeout=15)
+            err=f"http {r.status_code}" if r.status_code!=200 else "http 200 but no feed items"
+        except requests.RequestException as ex:
+            err=str(ex)[:120]
+    return n,items,err
 
 def fetch_gdelt(q):
     out=[]

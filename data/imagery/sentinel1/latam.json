@@ -1,17 +1,45 @@
 {
   "schema": "obsidian-imagery-sentinel1-v1",
   "region": "LATAM",
-  "generatedAt": "2026-11-13T17:18:32Z",
+  "generatedAt": "2027-01-01T13:28:02Z",
   "windowDays": 30,
   "purpose": "infrastructure and disaster change-detection leads only",
   "catalog": "earth-search",
   "collection": "sentinel-1-grd",
-  "attribution": "Copernicus Sentinel data 2026",
+  "attribution": "Copernicus Sentinel data 2027",
   "caveats": [
     "Overhead is not imaging: a scene shows what was overhead and not why.",
     "Radar change is a lead and not confirmation."
   ],
   "aois": [
+    {
+      "id": "latam-CU-21.50--77.80",
+      "kind": "feed-watch-point",
+      "label": "Feed watch point CU CUBA",
+      "lat": 21.5,
+      "lon": -77.8,
+      "bbox": [
+        -78.05,
+        21.25,
+        -77.55,
+        21.75
+      ],
+      "eventId": null
+    },
+    {
+      "id": "latam-CO-4.60--74.30",
+      "kind": "feed-watch-point",
+      "label": "Feed watch point CO COLOMBIA",
+      "lat": 4.6,
+      "lon": -74.3,
+      "bbox": [
+        -74.55,
+        4.35,
+        -74.05,
+        4.85
+      ],
+      "eventId": null
+    },
     {
       "id": "latam-VE-6.40--66.60",
       "kind": "feed-watch-point",
@@ -41,1174 +69,1057 @@
       "eventId": null
     },
     {
-      "id": "latam-CO-4.60--74.30",
+      "id": "latam-BR--14.20--51.90",
       "kind": "feed-watch-point",
-      "label": "Feed watch point CO COLOMBIA",
-      "lat": 4.6,
-      "lon": -74.3,
+      "label": "Feed watch point BR",
+      "lat": -14.2,
+      "lon": -51.9,
       "bbox": [
-        -74.55,
-        4.35,
-        -74.05,
-        4.85
-      ],
-      "eventId": null
-    },
-    {
-      "id": "latam-AR--38.40--63.60",
-      "kind": "feed-watch-point",
-      "label": "Feed watch point AR",
-      "lat": -38.4,
-      "lon": -63.6,
-      "bbox": [
-        -63.85,
-        -38.65,
-        -63.35,
-        -38.15
-      ],
-      "eventId": null
-    },
-    {
-      "id": "latam-EC--1.80--78.20",
-      "kind": "feed-watch-point",
-      "label": "Feed watch point EC",
-      "lat": -1.8,
-      "lon": -78.2,
-      "bbox": [
-        -78.45,
-        -2.05,
-        -77.95,
-        -1.55
+        -52.15,
+        -14.45,
+        -51.65,
+        -13.95
       ],
       "eventId": null
     }
   ],
-  "passCount": 33,
-  "pairedPassCount": 31,
+  "passCount": 31,
+  "pairedPassCount": 28,
   "passes": [
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261113T104221_20261113T104246_010317_0149B2",
-      "acquisitionTimeUtc": "2026-11-13T10:42:34Z",
+      "sceneId": "S1D_IW_GRDH_1SDV_20270101T090044_20270101T090109_006161_00BF35",
+      "acquisitionTimeUtc": "2027-01-01T09:00:57Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "descending",
+      "relativeOrbit": 170,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -53.2067977,
+        -15.5613296,
+        -50.5733301,
+        -13.5337006
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20270101T090044_20270101T090109_006161_00BF35",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20270101T090044_20270101T090109_006161_00BF35/thumbnail",
+      "aoiIds": [
+        "latam-BR--14.20--51.90"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261220T090045_20261220T090110_005986_00B91D",
+        "acquisitionTimeUtc": "2026-12-20T09:00:58Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "descending",
+        "relativeOrbit": 170,
+        "footprintBbox": [
+          -53.2076488,
+          -15.5614123,
+          -50.574181,
+          -13.5337831
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261220T090045_20261220T090110_005986_00B91D",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261220T090045_20261220T090110_005986_00B91D/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1C_IW_GRDH_1SDV_20261231T104219_20261231T104244_011017_01613D",
+      "acquisitionTimeUtc": "2026-12-31T10:42:32Z",
       "platform": "sentinel-1c",
       "orbitDirection": "descending",
       "relativeOrbit": 69,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -75.7513851,
-        3.2042804,
-        -73.2324357,
-        5.1791974
+        -75.7507367,
+        3.2044477,
+        -73.2319171,
+        5.1792629
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261113T104221_20261113T104246_010317_0149B2",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261113T104221_20261113T104246_010317_0149B2/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261231T104219_20261231T104244_011017_01613D",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261231T104219_20261231T104244_011017_01613D/thumbnail",
       "aoiIds": [
         "latam-CO-4.60--74.30"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261101T104221_20261101T104246_010142_0143E5",
-        "acquisitionTimeUtc": "2026-11-01T10:42:34Z",
+        "sceneId": "S1C_IW_GRDH_1SDV_20261219T104220_20261219T104245_010842_015B52",
+        "acquisitionTimeUtc": "2026-12-19T10:42:32Z",
         "platform": "sentinel-1c",
         "orbitDirection": "descending",
         "relativeOrbit": 69,
         "footprintBbox": [
-          -75.7515953,
-          3.2042544,
-          -73.2322905,
-          5.1791669
+          -75.7514837,
+          3.2042855,
+          -73.2325262,
+          5.1792089
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261101T104221_20261101T104246_010142_0143E5",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261101T104221_20261101T104246_010142_0143E5/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261219T104220_20261219T104245_010842_015B52",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261219T104220_20261219T104245_010842_015B52/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261112T105220_20261112T105245_005433_00A5F2",
-      "acquisitionTimeUtc": "2026-11-12T10:52:33Z",
+      "sceneId": "S1D_IW_GRDH_1SDV_20261230T231800_20261230T231825_006141_00BE86",
+      "acquisitionTimeUtc": "2026-12-30T23:18:13Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "ascending",
+      "relativeOrbit": 150,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -79.2188498,
+        20.5869131,
+        -76.5278883,
+        22.5155797
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261230T231800_20261230T231825_006141_00BE86",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261230T231800_20261230T231825_006141_00BE86/thumbnail",
+      "aoiIds": [
+        "latam-CU-21.50--77.80"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261218T231801_20261218T231826_005966_00B870",
+        "acquisitionTimeUtc": "2026-12-18T23:18:13Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "ascending",
+        "relativeOrbit": 150,
+        "footprintBbox": [
+          -79.2199838,
+          20.5869584,
+          -76.5290189,
+          22.5156273
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261218T231801_20261218T231826_005966_00B870",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261218T231801_20261218T231826_005966_00B870/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1D_IW_GRDH_1SDV_20261230T104646_20261230T104711_006133_00BE3D",
+      "acquisitionTimeUtc": "2026-12-30T10:46:58Z",
       "platform": "sentinel-1d",
       "orbitDirection": "descending",
       "relativeOrbit": 142,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -79.0016096,
-        -2.3756968,
-        -76.4365223,
-        -0.3803043
+        -74.9198024,
+        17.8189818,
+        -72.2776458,
+        19.6395036
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261112T105220_20261112T105245_005433_00A5F2",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261112T105220_20261112T105245_005433_00A5F2/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261230T104646_20261230T104711_006133_00BE3D",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261230T104646_20261230T104711_006133_00BE3D/thumbnail",
       "aoiIds": [
-        "latam-EC--1.80--78.20"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261031T105221_20261031T105246_005258_009FEA",
-        "acquisitionTimeUtc": "2026-10-31T10:52:33Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "descending",
-        "relativeOrbit": 142,
-        "footprintBbox": [
-          -79.0015046,
-          -2.3759624,
-          -76.4364214,
-          -0.3802079
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261031T105221_20261031T105246_005258_009FEA",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261031T105221_20261031T105246_005258_009FEA/thumbnail",
-        "daysEarlier": 12.0
-      }
+        "latam-HT-18.97--72.30"
+      ]
     },
     {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261112T092347_20261112T092412_005432_00A5EA",
-      "acquisitionTimeUtc": "2026-11-12T09:24:00Z",
-      "platform": "sentinel-1d",
-      "orbitDirection": "descending",
-      "relativeOrbit": 141,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -64.6500548,
-        -39.0764018,
-        -61.3537475,
-        -36.9430481
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261112T092347_20261112T092412_005432_00A5EA",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261112T092347_20261112T092412_005432_00A5EA/thumbnail",
-      "aoiIds": [
-        "latam-AR--38.40--63.60"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261031T092348_20261031T092413_005257_009FE1",
-        "acquisitionTimeUtc": "2026-10-31T09:24:00Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "descending",
-        "relativeOrbit": 141,
-        "footprintBbox": [
-          -64.6503221,
-          -39.0760702,
-          -61.354458,
-          -36.942713
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261031T092348_20261031T092413_005257_009FE1",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261031T092348_20261031T092413_005257_009FE1/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261110T232758_20261110T232823_005411_00A539",
-      "acquisitionTimeUtc": "2026-11-10T23:28:10Z",
-      "platform": "sentinel-1d",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 120,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -78.3739778,
-        -3.1094341,
-        -75.8718929,
-        -1.1225907
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261110T232758_20261110T232823_005411_00A539",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261110T232758_20261110T232823_005411_00A539/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261029T232758_20261029T232823_005236_009F2A",
-        "acquisitionTimeUtc": "2026-10-29T23:28:11Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 120,
-        "footprintBbox": [
-          -78.3740605,
-          -3.1094194,
-          -75.8719704,
-          -1.1225719
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261029T232758_20261029T232823_005236_009F2A",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261029T232758_20261029T232823_005236_009F2A/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261110T224038_20261110T224103_010281_014883",
-      "acquisitionTimeUtc": "2026-11-10T22:40:51Z",
+      "sceneId": "S1C_IW_GRDH_1SDV_20261228T224036_20261228T224101_010981_016007",
+      "acquisitionTimeUtc": "2026-12-28T22:40:49Z",
       "platform": "sentinel-1c",
       "orbitDirection": "ascending",
       "relativeOrbit": 33,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -67.7967579,
-        5.105684,
-        -65.2455916,
-        7.0735708
+        -67.7974671,
+        5.1055827,
+        -65.2466547,
+        7.0734769
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261110T224038_20261110T224103_010281_014883",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261110T224038_20261110T224103_010281_014883/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261228T224036_20261228T224101_010981_016007",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261228T224036_20261228T224101_010981_016007/thumbnail",
       "aoiIds": [
         "latam-VE-6.40--66.60"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261029T224039_20261029T224104_010106_0142C2",
-        "acquisitionTimeUtc": "2026-10-29T22:40:51Z",
+        "sceneId": "S1C_IW_GRDH_1SDV_20261216T224037_20261216T224102_010806_015A1C",
+        "acquisitionTimeUtc": "2026-12-16T22:40:49Z",
         "platform": "sentinel-1c",
         "orbitDirection": "ascending",
         "relativeOrbit": 33,
         "footprintBbox": [
-          -67.7974466,
-          5.1056399,
-          -65.2462555,
-          7.0735459
+          -67.7976301,
+          5.1055956,
+          -65.2460655,
+          7.0735093
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261029T224039_20261029T224104_010106_0142C2",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261029T224039_20261029T224104_010106_0142C2/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261216T224037_20261216T224102_010806_015A1C",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261216T224037_20261216T224102_010806_015A1C/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261109T233611_20261109T233636_010266_01480F",
-      "acquisitionTimeUtc": "2026-11-09T23:36:24Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 18,
+      "sceneId": "S1D_IW_GRDH_1SDV_20261228T110226_20261228T110251_006104_00BD41",
+      "acquisitionTimeUtc": "2026-12-28T11:02:39Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "descending",
+      "relativeOrbit": 113,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -80.6349802,
-        -2.3388043,
-        -78.0677719,
-        -0.343836
+        -78.4829301,
+        20.5536516,
+        -75.7928554,
+        22.4823263
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261109T233611_20261109T233636_010266_01480F",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261109T233611_20261109T233636_010266_01480F/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261228T110226_20261228T110251_006104_00BD41",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261228T110226_20261228T110251_006104_00BD41/thumbnail",
       "aoiIds": [
-        "latam-EC--1.80--78.20"
+        "latam-CU-21.50--77.80"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261028T233612_20261028T233637_010091_014251",
-        "acquisitionTimeUtc": "2026-10-28T23:36:24Z",
-        "platform": "sentinel-1c",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 18,
+        "sceneId": "S1D_IW_GRDH_1SDV_20261216T110227_20261216T110252_005929_00B723",
+        "acquisitionTimeUtc": "2026-12-16T11:02:40Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "descending",
+        "relativeOrbit": 113,
         "footprintBbox": [
-          -80.6357294,
-          -2.33877,
-          -78.0685696,
-          -0.3438394
+          -78.4840463,
+          20.5536781,
+          -75.7935924,
+          22.4823492
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261028T233612_20261028T233637_010091_014251",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261028T233612_20261028T233637_010091_014251/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261216T110227_20261216T110252_005929_00B723",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261216T110227_20261216T110252_005929_00B723/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261109T225252_20261109T225317_005397_00A4B4",
-      "acquisitionTimeUtc": "2026-11-09T22:53:04Z",
+      "sceneId": "S1D_IW_GRDH_1SDV_20261227T225250_20261227T225315_006097_00BCFD",
+      "acquisitionTimeUtc": "2026-12-27T22:53:02Z",
       "platform": "sentinel-1d",
       "orbitDirection": "ascending",
       "relativeOrbit": 106,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -72.6769295,
-        18.8086824,
-        -70.0084606,
-        20.7393806
+        -72.6776151,
+        18.8082768,
+        -70.0091359,
+        20.7393543
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261109T225252_20261109T225317_005397_00A4B4",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261109T225252_20261109T225317_005397_00A4B4/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261227T225250_20261227T225315_006097_00BCFD",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261227T225250_20261227T225315_006097_00BCFD/thumbnail",
+      "aoiIds": [
+        "latam-HT-18.97--72.30"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261215T225250_20261215T225315_005922_00B6DA",
+        "acquisitionTimeUtc": "2026-12-15T22:53:03Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "ascending",
+        "relativeOrbit": 106,
+        "footprintBbox": [
+          -72.6775539,
+          18.808344,
+          -70.009076,
+          20.7394206
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261215T225250_20261215T225315_005922_00B6DA",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261215T225250_20261215T225315_005922_00B6DA/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1D_IW_GRDH_1SDV_20261225T103821_20261225T103846_006060_00BBC1",
+      "acquisitionTimeUtc": "2026-12-25T10:38:33Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "descending",
+      "relativeOrbit": 69,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -72.7261358,
+        18.4287738,
+        -70.063154,
+        20.3591498
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261225T103821_20261225T103846_006060_00BBC1",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261225T103821_20261225T103846_006060_00BBC1/thumbnail",
       "aoiIds": [
         "latam-HT-18.97--72.30"
       ]
     },
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261108T230030_20261108T230100_010252_01479B",
-      "acquisitionTimeUtc": "2026-11-08T23:00:45Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 4,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -74.5106429,
-        17.4789166,
-        -71.8349504,
-        19.6722716
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261108T230030_20261108T230100_010252_01479B",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261108T230030_20261108T230100_010252_01479B/thumbnail",
-      "aoiIds": [
-        "latam-HT-18.97--72.30"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261027T230031_20261027T230100_010077_0141D6",
-        "acquisitionTimeUtc": "2026-10-27T23:00:46Z",
-        "platform": "sentinel-1c",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 4,
-        "footprintBbox": [
-          -74.5115346,
-          17.4781342,
-          -71.8358831,
-          19.6721981
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261027T230031_20261027T230100_010077_0141D6",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261027T230031_20261027T230100_010077_0141D6/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261106T231302_20261106T231327_010223_0146A6",
-      "acquisitionTimeUtc": "2026-11-06T23:13:14Z",
+      "sceneId": "S1C_IW_GRDH_1SDV_20261224T231300_20261224T231325_010923_015E19",
+      "acquisitionTimeUtc": "2026-12-24T23:13:12Z",
       "platform": "sentinel-1c",
       "orbitDirection": "ascending",
       "relativeOrbit": 150,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -75.5929994,
-        3.190283,
-        -73.0860365,
-        5.164416
+        -75.5948703,
+        3.1897814,
+        -73.0877796,
+        5.1640925
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261106T231302_20261106T231327_010223_0146A6",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261106T231302_20261106T231327_010223_0146A6/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261224T231300_20261224T231325_010923_015E19",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261224T231300_20261224T231325_010923_015E19/thumbnail",
       "aoiIds": [
         "latam-CO-4.60--74.30"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261025T231302_20261025T231327_010048_0140DC",
-        "acquisitionTimeUtc": "2026-10-25T23:13:14Z",
+        "sceneId": "S1C_IW_GRDH_1SDV_20261212T231300_20261212T231325_010748_015831",
+        "acquisitionTimeUtc": "2026-12-12T23:13:13Z",
         "platform": "sentinel-1c",
         "orbitDirection": "ascending",
         "relativeOrbit": 150,
         "footprintBbox": [
-          -75.5925021,
-          3.1902144,
-          -73.0851284,
-          5.1640966
+          -75.5943574,
+          3.1901535,
+          -73.0875195,
+          5.1641881
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261025T231302_20261025T231327_010048_0140DC",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261025T231302_20261025T231327_010048_0140DC/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261212T231300_20261212T231325_010748_015831",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261212T231300_20261212T231325_010748_015831/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261106T105207_20261106T105232_010215_014663",
-      "acquisitionTimeUtc": "2026-11-06T10:52:20Z",
+      "sceneId": "S1C_IW_GRDH_1SDV_20261224T104633_20261224T104659_010915_015DD7",
+      "acquisitionTimeUtc": "2026-12-24T10:46:46Z",
       "platform": "sentinel-1c",
       "orbitDirection": "descending",
       "relativeOrbit": 142,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -79.0014275,
-        -2.3760311,
-        -76.4359738,
-        -0.3802725
+        -74.9207627,
+        17.8194951,
+        -72.2792188,
+        19.6393597
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261106T105207_20261106T105232_010215_014663",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261106T105207_20261106T105232_010215_014663/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261224T104633_20261224T104659_010915_015DD7",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261224T104633_20261224T104659_010915_015DD7/thumbnail",
       "aoiIds": [
-        "latam-EC--1.80--78.20",
         "latam-HT-18.97--72.30"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261025T105207_20261025T105232_010040_01409C",
-        "acquisitionTimeUtc": "2026-10-25T10:52:20Z",
+        "sceneId": "S1C_IW_GRDH_1SDV_20261212T104634_20261212T104659_010740_0157EF",
+        "acquisitionTimeUtc": "2026-12-12T10:46:46Z",
         "platform": "sentinel-1c",
         "orbitDirection": "descending",
         "relativeOrbit": 142,
         "footprintBbox": [
-          -78.9988546,
-          -2.3759985,
-          -76.4338109,
-          -0.3802747
+          -74.9201344,
+          17.8188516,
+          -72.2782299,
+          19.6394602
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261025T105207_20261025T105232_010040_01409C",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261025T105207_20261025T105232_010040_01409C/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261212T104634_20261212T104659_010740_0157EF",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261212T104634_20261212T104659_010740_0157EF/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261105T093158_20261105T093223_005330_00A25D",
-      "acquisitionTimeUtc": "2026-11-05T09:32:10Z",
+      "sceneId": "S1D_IW_GRDH_1SDV_20261221T111037_20261221T111102_006002_00B9B8",
+      "acquisitionTimeUtc": "2026-12-21T11:10:50Z",
       "platform": "sentinel-1d",
       "orbitDirection": "descending",
-      "relativeOrbit": 39,
+      "relativeOrbit": 11,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -66.6193175,
-        -38.853492,
-        -63.3307357,
-        -36.7216054
+        -80.4975408,
+        20.7690042,
+        -77.8039334,
+        22.6976271
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261105T093158_20261105T093223_005330_00A25D",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261105T093158_20261105T093223_005330_00A25D/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261221T111037_20261221T111102_006002_00B9B8",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261221T111037_20261221T111102_006002_00B9B8/thumbnail",
       "aoiIds": [
-        "latam-AR--38.40--63.60"
+        "latam-CU-21.50--77.80"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261024T093158_20261024T093223_005155_009C62",
-        "acquisitionTimeUtc": "2026-10-24T09:32:10Z",
+        "sceneId": "S1D_IW_GRDH_1SDV_20261209T111037_20261209T111054_005827_00B3A7",
+        "acquisitionTimeUtc": "2026-12-09T11:10:46Z",
         "platform": "sentinel-1d",
         "orbitDirection": "descending",
-        "relativeOrbit": 39,
+        "relativeOrbit": 11,
         "footprintBbox": [
-          -66.6185852,
-          -38.8530811,
-          -63.3311048,
-          -36.722199
+          -80.4016485,
+          21.3950382,
+          -77.8042949,
+          22.697394
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261024T093158_20261024T093223_005155_009C62",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261024T093158_20261024T093223_005155_009C62/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261209T111037_20261209T111054_005827_00B3A7",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261209T111037_20261209T111054_005827_00B3A7/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261104T232802_20261104T232827_010193_0145A1",
-      "acquisitionTimeUtc": "2026-11-04T23:28:14Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 120,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -78.5662841,
-        -2.093634,
-        -76.0914748,
-        -0.1129924
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261104T232802_20261104T232827_010193_0145A1",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261104T232802_20261104T232827_010193_0145A1/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261023T232801_20261023T232826_010018_013FDD",
-        "acquisitionTimeUtc": "2026-10-23T23:28:14Z",
-        "platform": "sentinel-1c",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 120,
-        "footprintBbox": [
-          -78.5620566,
-          -2.093671,
-          -76.0871091,
-          -0.1129908
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261023T232801_20261023T232826_010018_013FDD",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261023T232801_20261023T232826_010018_013FDD/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261103T233605_20261103T233630_005309_00A1B6",
-      "acquisitionTimeUtc": "2026-11-03T23:36:18Z",
+      "sceneId": "S1D_IW_GRDH_1SDV_20261220T230044_20261220T230109_005995_00B971",
+      "acquisitionTimeUtc": "2026-12-20T23:00:57Z",
       "platform": "sentinel-1d",
       "orbitDirection": "ascending",
-      "relativeOrbit": 18,
+      "relativeOrbit": 4,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -80.4031492,
-        -3.515339,
-        -77.8355221,
-        -1.5197531
+        -74.4900525,
+        17.6322026,
+        -71.8417049,
+        19.5691372
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261103T233605_20261103T233630_005309_00A1B6",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261103T233605_20261103T233630_005309_00A1B6/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261220T230044_20261220T230109_005995_00B971",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261220T230044_20261220T230109_005995_00B971/thumbnail",
       "aoiIds": [
-        "latam-EC--1.80--78.20"
+        "latam-HT-18.97--72.30"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261022T233606_20261022T233631_005134_009BB8",
-        "acquisitionTimeUtc": "2026-10-22T23:36:18Z",
+        "sceneId": "S1D_IW_GRDH_1SDV_20261208T230045_20261208T230110_005820_00B360",
+        "acquisitionTimeUtc": "2026-12-08T23:00:57Z",
         "platform": "sentinel-1d",
         "orbitDirection": "ascending",
-        "relativeOrbit": 18,
+        "relativeOrbit": 4,
         "footprintBbox": [
-          -80.4033122,
-          -3.515428,
-          -77.8356815,
-          -1.5198393
+          -74.4889597,
+          17.6322012,
+          -71.8409874,
+          19.5691336
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261022T233606_20261022T233631_005134_009BB8",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261022T233606_20261022T233631_005134_009BB8/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261208T230045_20261208T230110_005820_00B360",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261208T230045_20261208T230110_005820_00B360/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261101T104221_20261101T104246_010142_0143E5",
-      "acquisitionTimeUtc": "2026-11-01T10:42:34Z",
+      "sceneId": "S1D_IW_GRDH_1SDV_20261220T090045_20261220T090110_005986_00B91D",
+      "acquisitionTimeUtc": "2026-12-20T09:00:58Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "descending",
+      "relativeOrbit": 170,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -53.2076488,
+        -15.5614123,
+        -50.574181,
+        -13.5337831
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261220T090045_20261220T090110_005986_00B91D",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261220T090045_20261220T090110_005986_00B91D/thumbnail",
+      "aoiIds": [
+        "latam-BR--14.20--51.90"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261208T090046_20261208T090111_005811_00B30F",
+        "acquisitionTimeUtc": "2026-12-08T09:00:58Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "descending",
+        "relativeOrbit": 170,
+        "footprintBbox": [
+          -53.2067006,
+          -15.5615907,
+          -50.5732344,
+          -13.5339628
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261208T090046_20261208T090111_005811_00B30F",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261208T090046_20261208T090111_005811_00B30F/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1C_IW_GRDH_1SDV_20261219T104220_20261219T104245_010842_015B52",
+      "acquisitionTimeUtc": "2026-12-19T10:42:32Z",
       "platform": "sentinel-1c",
       "orbitDirection": "descending",
       "relativeOrbit": 69,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -75.7515953,
-        3.2042544,
-        -73.2322905,
-        5.1791669
+        -75.7514837,
+        3.2042855,
+        -73.2325262,
+        5.1792089
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261101T104221_20261101T104246_010142_0143E5",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261101T104221_20261101T104246_010142_0143E5/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261219T104220_20261219T104245_010842_015B52",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261219T104220_20261219T104245_010842_015B52/thumbnail",
       "aoiIds": [
         "latam-CO-4.60--74.30"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261020T104222_20261020T104247_009967_013DFF",
-        "acquisitionTimeUtc": "2026-10-20T10:42:34Z",
+        "sceneId": "S1C_IW_GRDH_1SDV_20261207T104220_20261207T104245_010667_015561",
+        "acquisitionTimeUtc": "2026-12-07T10:42:33Z",
         "platform": "sentinel-1c",
         "orbitDirection": "descending",
         "relativeOrbit": 69,
         "footprintBbox": [
-          -75.7516565,
-          3.2041735,
-          -73.2327137,
-          5.1790853
+          -75.7511806,
+          3.204142,
+          -73.2322207,
+          5.1790673
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261020T104222_20261020T104247_009967_013DFF",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261020T104222_20261020T104247_009967_013DFF/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261207T104220_20261207T104245_010667_015561",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261207T104220_20261207T104245_010667_015561/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261031T105221_20261031T105246_005258_009FEA",
-      "acquisitionTimeUtc": "2026-10-31T10:52:33Z",
-      "platform": "sentinel-1d",
-      "orbitDirection": "descending",
-      "relativeOrbit": 142,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -79.0015046,
-        -2.3759624,
-        -76.4364214,
-        -0.3802079
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261031T105221_20261031T105246_005258_009FEA",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261031T105221_20261031T105246_005258_009FEA/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261019T105221_20261019T105246_005083_0099E5",
-        "acquisitionTimeUtc": "2026-10-19T10:52:33Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "descending",
-        "relativeOrbit": 142,
-        "footprintBbox": [
-          -79.0017697,
-          -2.3759726,
-          -76.4366936,
-          -0.3802237
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261019T105221_20261019T105246_005083_0099E5",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261019T105221_20261019T105246_005083_0099E5/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261031T092348_20261031T092413_005257_009FE1",
-      "acquisitionTimeUtc": "2026-10-31T09:24:00Z",
-      "platform": "sentinel-1d",
-      "orbitDirection": "descending",
-      "relativeOrbit": 141,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -64.6503221,
-        -39.0760702,
-        -61.354458,
-        -36.942713
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261031T092348_20261031T092413_005257_009FE1",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261031T092348_20261031T092413_005257_009FE1/thumbnail",
-      "aoiIds": [
-        "latam-AR--38.40--63.60"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261019T092348_20261019T092413_005082_0099DE",
-        "acquisitionTimeUtc": "2026-10-19T09:24:00Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "descending",
-        "relativeOrbit": 141,
-        "footprintBbox": [
-          -64.6505383,
-          -39.0760956,
-          -61.3542218,
-          -36.942736
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261019T092348_20261019T092413_005082_0099DE",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261019T092348_20261019T092413_005082_0099DE/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261029T232758_20261029T232823_005236_009F2A",
-      "acquisitionTimeUtc": "2026-10-29T23:28:11Z",
+      "sceneId": "S1D_IW_GRDH_1SDV_20261218T231801_20261218T231826_005966_00B870",
+      "acquisitionTimeUtc": "2026-12-18T23:18:13Z",
       "platform": "sentinel-1d",
       "orbitDirection": "ascending",
-      "relativeOrbit": 120,
+      "relativeOrbit": 150,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -78.3740605,
-        -3.1094194,
-        -75.8719704,
-        -1.1225719
+        -79.2199838,
+        20.5869584,
+        -76.5290189,
+        22.5156273
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261029T232758_20261029T232823_005236_009F2A",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261029T232758_20261029T232823_005236_009F2A/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261218T231801_20261218T231826_005966_00B870",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261218T231801_20261218T231826_005966_00B870/thumbnail",
       "aoiIds": [
-        "latam-EC--1.80--78.20"
+        "latam-CU-21.50--77.80"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261017T232758_20261017T232823_005061_009932",
-        "acquisitionTimeUtc": "2026-10-17T23:28:11Z",
+        "sceneId": "S1D_IW_GRDH_1SDV_20261206T231801_20261206T231826_005791_00B25D",
+        "acquisitionTimeUtc": "2026-12-06T23:18:14Z",
         "platform": "sentinel-1d",
         "orbitDirection": "ascending",
-        "relativeOrbit": 120,
+        "relativeOrbit": 150,
         "footprintBbox": [
-          -78.3747468,
-          -3.1093614,
-          -75.8726884,
-          -1.1225391
+          -79.218578,
+          20.5870199,
+          -76.527618,
+          22.5156854
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261017T232758_20261017T232823_005061_009932",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261017T232758_20261017T232823_005061_009932/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261206T231801_20261206T231826_005791_00B25D",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261206T231801_20261206T231826_005791_00B25D/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261029T224039_20261029T224104_010106_0142C2",
-      "acquisitionTimeUtc": "2026-10-29T22:40:51Z",
+      "sceneId": "S1C_IW_GRDH_1SDV_20261216T224037_20261216T224102_010806_015A1C",
+      "acquisitionTimeUtc": "2026-12-16T22:40:49Z",
       "platform": "sentinel-1c",
       "orbitDirection": "ascending",
       "relativeOrbit": 33,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -67.7974466,
-        5.1056399,
-        -65.2462555,
-        7.0735459
+        -67.7976301,
+        5.1055956,
+        -65.2460655,
+        7.0735093
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261029T224039_20261029T224104_010106_0142C2",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261029T224039_20261029T224104_010106_0142C2/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261216T224037_20261216T224102_010806_015A1C",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261216T224037_20261216T224102_010806_015A1C/thumbnail",
       "aoiIds": [
         "latam-VE-6.40--66.60"
-      ]
-    },
-    {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261028T233612_20261028T233637_010091_014251",
-      "acquisitionTimeUtc": "2026-10-28T23:36:24Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 18,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -80.6357294,
-        -2.33877,
-        -78.0685696,
-        -0.3438394
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261028T233612_20261028T233637_010091_014251",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261028T233612_20261028T233637_010091_014251/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261016T233612_20261016T233637_009916_013C53",
-        "acquisitionTimeUtc": "2026-10-16T23:36:24Z",
+        "sceneId": "S1C_IW_GRDH_1SDV_20261204T224038_20261204T224103_010631_01542D",
+        "acquisitionTimeUtc": "2026-12-04T22:40:50Z",
         "platform": "sentinel-1c",
         "orbitDirection": "ascending",
-        "relativeOrbit": 18,
+        "relativeOrbit": 33,
         "footprintBbox": [
-          -80.6354837,
-          -2.3388244,
-          -78.068316,
-          -0.3438876
+          -67.7972142,
+          5.1055518,
+          -65.2456914,
+          7.0734333
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261016T233612_20261016T233637_009916_013C53",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261016T233612_20261016T233637_009916_013C53/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261204T224038_20261204T224103_010631_01542D",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261204T224038_20261204T224103_010631_01542D/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261027T230031_20261027T230100_010077_0141D6",
-      "acquisitionTimeUtc": "2026-10-27T23:00:46Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 4,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -74.5115346,
-        17.4781342,
-        -71.8358831,
-        19.6721981
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261027T230031_20261027T230100_010077_0141D6",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261027T230031_20261027T230100_010077_0141D6/thumbnail",
-      "aoiIds": [
-        "latam-HT-18.97--72.30"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261015T230031_20261015T230100_009902_013BE8",
-        "acquisitionTimeUtc": "2026-10-15T23:00:46Z",
-        "platform": "sentinel-1c",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 4,
-        "footprintBbox": [
-          -74.5109425,
-          17.4785143,
-          -71.8348668,
-          19.6722502
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261015T230031_20261015T230100_009902_013BE8",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261015T230031_20261015T230100_009902_013BE8/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261025T231302_20261025T231327_010048_0140DC",
-      "acquisitionTimeUtc": "2026-10-25T23:13:14Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 150,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -75.5925021,
-        3.1902144,
-        -73.0851284,
-        5.1640966
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261025T231302_20261025T231327_010048_0140DC",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261025T231302_20261025T231327_010048_0140DC/thumbnail",
-      "aoiIds": [
-        "latam-CO-4.60--74.30"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261013T231302_20261013T231327_009873_013AF1",
-        "acquisitionTimeUtc": "2026-10-13T23:13:15Z",
-        "platform": "sentinel-1c",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 150,
-        "footprintBbox": [
-          -75.5934406,
-          3.1902712,
-          -73.0863316,
-          5.164232
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261013T231302_20261013T231327_009873_013AF1",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261013T231302_20261013T231327_009873_013AF1/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261025T105207_20261025T105232_010040_01409C",
-      "acquisitionTimeUtc": "2026-10-25T10:52:20Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "descending",
-      "relativeOrbit": 142,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -78.9988546,
-        -2.3759985,
-        -76.4338109,
-        -0.3802747
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261025T105207_20261025T105232_010040_01409C",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261025T105207_20261025T105232_010040_01409C/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20",
-        "latam-HT-18.97--72.30"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261013T105208_20261013T105233_009865_013AAE",
-        "acquisitionTimeUtc": "2026-10-13T10:52:20Z",
-        "platform": "sentinel-1c",
-        "orbitDirection": "descending",
-        "relativeOrbit": 142,
-        "footprintBbox": [
-          -79.0009445,
-          -2.3761174,
-          -76.4358618,
-          -0.3803633
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261013T105208_20261013T105233_009865_013AAE",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261013T105208_20261013T105233_009865_013AAE/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261024T093158_20261024T093223_005155_009C62",
-      "acquisitionTimeUtc": "2026-10-24T09:32:10Z",
+      "sceneId": "S1D_IW_GRDH_1SDV_20261216T110227_20261216T110252_005929_00B723",
+      "acquisitionTimeUtc": "2026-12-16T11:02:40Z",
       "platform": "sentinel-1d",
       "orbitDirection": "descending",
-      "relativeOrbit": 39,
+      "relativeOrbit": 113,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -66.6185852,
-        -38.8530811,
-        -63.3311048,
-        -36.722199
+        -78.4840463,
+        20.5536781,
+        -75.7935924,
+        22.4823492
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261024T093158_20261024T093223_005155_009C62",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261024T093158_20261024T093223_005155_009C62/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261216T110227_20261216T110252_005929_00B723",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261216T110227_20261216T110252_005929_00B723/thumbnail",
       "aoiIds": [
-        "latam-AR--38.40--63.60"
+        "latam-CU-21.50--77.80"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261012T093158_20261012T093220_004980_009668",
-        "acquisitionTimeUtc": "2026-10-12T09:32:09Z",
+        "sceneId": "S1D_IW_GRDH_1SDV_20261204T110228_20261204T110253_005754_00B110",
+        "acquisitionTimeUtc": "2026-12-04T11:02:40Z",
         "platform": "sentinel-1d",
         "orbitDirection": "descending",
-        "relativeOrbit": 39,
+        "relativeOrbit": 113,
         "footprintBbox": [
-          -66.5431149,
-          -38.5463854,
-          -63.3291191,
-          -36.7220798
+          -78.4828814,
+          20.5540212,
+          -75.7928138,
+          22.4823065
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261012T093158_20261012T093220_004980_009668",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261012T093158_20261012T093220_004980_009668/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261204T110228_20261204T110253_005754_00B110",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261204T110228_20261204T110253_005754_00B110/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261023T232801_20261023T232826_010018_013FDD",
-      "acquisitionTimeUtc": "2026-10-23T23:28:14Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 120,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -78.5620566,
-        -2.093671,
-        -76.0871091,
-        -0.1129908
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261023T232801_20261023T232826_010018_013FDD",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261023T232801_20261023T232826_010018_013FDD/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261011T232802_20261011T232827_009843_0139E2",
-        "acquisitionTimeUtc": "2026-10-11T23:28:15Z",
-        "platform": "sentinel-1c",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 120,
-        "footprintBbox": [
-          -78.5661589,
-          -2.0938675,
-          -76.0913334,
-          -0.113213
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261011T232802_20261011T232827_009843_0139E2",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261011T232802_20261011T232827_009843_0139E2/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261022T233606_20261022T233631_005134_009BB8",
-      "acquisitionTimeUtc": "2026-10-22T23:36:18Z",
-      "platform": "sentinel-1d",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 18,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -80.4033122,
-        -3.515428,
-        -77.8356815,
-        -1.5198393
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261022T233606_20261022T233631_005134_009BB8",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261022T233606_20261022T233631_005134_009BB8/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261010T233606_20261010T233631_004959_0095B7",
-        "acquisitionTimeUtc": "2026-10-10T23:36:18Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 18,
-        "footprintBbox": [
-          -80.4028662,
-          -3.5151327,
-          -77.8352336,
-          -1.519907
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261010T233606_20261010T233631_004959_0095B7",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261010T233606_20261010T233631_004959_0095B7/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261021T230047_20261021T230112_005120_009B32",
-      "acquisitionTimeUtc": "2026-10-21T23:00:59Z",
-      "platform": "sentinel-1d",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 4,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -74.4898465,
-        17.6322518,
-        -71.8414853,
-        19.5691963
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261021T230047_20261021T230112_005120_009B32",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261021T230047_20261021T230112_005120_009B32/thumbnail",
-      "aoiIds": [
-        "latam-HT-18.97--72.30"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261009T230047_20261009T230112_004945_00952B",
-        "acquisitionTimeUtc": "2026-10-09T23:00:59Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 4,
-        "footprintBbox": [
-          -74.4890523,
-          17.6321733,
-          -71.8410599,
-          19.5691204
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261009T230047_20261009T230112_004945_00952B",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261009T230047_20261009T230112_004945_00952B/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261020T104222_20261020T104247_009967_013DFF",
-      "acquisitionTimeUtc": "2026-10-20T10:42:34Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "descending",
-      "relativeOrbit": 69,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -75.7516565,
-        3.2041735,
-        -73.2327137,
-        5.1790853
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261020T104222_20261020T104247_009967_013DFF",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261020T104222_20261020T104247_009967_013DFF/thumbnail",
-      "aoiIds": [
-        "latam-CO-4.60--74.30"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261008T104222_20261008T104247_009792_013813",
-        "acquisitionTimeUtc": "2026-10-08T10:42:34Z",
-        "platform": "sentinel-1c",
-        "orbitDirection": "descending",
-        "relativeOrbit": 69,
-        "footprintBbox": [
-          -75.7514049,
-          3.2041007,
-          -73.2324702,
-          5.1790061
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261008T104222_20261008T104247_009792_013813",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261008T104222_20261008T104247_009792_013813/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261019T105221_20261019T105246_005083_0099E5",
-      "acquisitionTimeUtc": "2026-10-19T10:52:33Z",
-      "platform": "sentinel-1d",
-      "orbitDirection": "descending",
-      "relativeOrbit": 142,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -79.0017697,
-        -2.3759726,
-        -76.4366936,
-        -0.3802237
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261019T105221_20261019T105246_005083_0099E5",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261019T105221_20261019T105246_005083_0099E5/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20",
-        "latam-HT-18.97--72.30"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261007T105221_20261007T105246_004908_0093DE",
-        "acquisitionTimeUtc": "2026-10-07T10:52:33Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "descending",
-        "relativeOrbit": 142,
-        "footprintBbox": [
-          -79.0015615,
-          -2.376063,
-          -76.4364878,
-          -0.3803158
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261007T105221_20261007T105246_004908_0093DE",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261007T105221_20261007T105246_004908_0093DE/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261019T092348_20261019T092413_005082_0099DE",
-      "acquisitionTimeUtc": "2026-10-19T09:24:00Z",
-      "platform": "sentinel-1d",
-      "orbitDirection": "descending",
-      "relativeOrbit": 141,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -64.6505383,
-        -39.0760956,
-        -61.3542218,
-        -36.942736
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261019T092348_20261019T092413_005082_0099DE",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261019T092348_20261019T092413_005082_0099DE/thumbnail",
-      "aoiIds": [
-        "latam-AR--38.40--63.60"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261007T092348_20261007T092413_004907_0093D4",
-        "acquisitionTimeUtc": "2026-10-07T09:24:00Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "descending",
-        "relativeOrbit": 141,
-        "footprintBbox": [
-          -64.6497408,
-          -39.0762974,
-          -61.3534322,
-          -36.9429429
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261007T092348_20261007T092413_004907_0093D4",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261007T092348_20261007T092413_004907_0093D4/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261017T232758_20261017T232823_005061_009932",
-      "acquisitionTimeUtc": "2026-10-17T23:28:11Z",
-      "platform": "sentinel-1d",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 120,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -78.3747468,
-        -3.1093614,
-        -75.8726884,
-        -1.1225391
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261017T232758_20261017T232823_005061_009932",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261017T232758_20261017T232823_005061_009932/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261005T232759_20261005T232824_004886_00931D",
-        "acquisitionTimeUtc": "2026-10-05T23:28:11Z",
-        "platform": "sentinel-1d",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 120,
-        "footprintBbox": [
-          -78.3746204,
-          -3.1093811,
-          -75.8725607,
-          -1.1225577
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261005T232759_20261005T232824_004886_00931D",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261005T232759_20261005T232824_004886_00931D/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261016T233612_20261016T233637_009916_013C53",
-      "acquisitionTimeUtc": "2026-10-16T23:36:24Z",
-      "platform": "sentinel-1c",
-      "orbitDirection": "ascending",
-      "relativeOrbit": 18,
-      "instrumentMode": "IW",
-      "footprintBbox": [
-        -80.6354837,
-        -2.3388244,
-        -78.068316,
-        -0.3438876
-      ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261016T233612_20261016T233637_009916_013C53",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261016T233612_20261016T233637_009916_013C53/thumbnail",
-      "aoiIds": [
-        "latam-EC--1.80--78.20"
-      ],
-      "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261004T233613_20261004T233638_009741_013671",
-        "acquisitionTimeUtc": "2026-10-04T23:36:25Z",
-        "platform": "sentinel-1c",
-        "orbitDirection": "ascending",
-        "relativeOrbit": 18,
-        "footprintBbox": [
-          -80.6376537,
-          -2.3386498,
-          -78.0704659,
-          -0.3436975
-        ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261004T233613_20261004T233638_009741_013671",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261004T233613_20261004T233638_009741_013671/thumbnail",
-        "daysEarlier": 12.0
-      }
-    },
-    {
-      "sceneId": "S1D_IW_GRDH_1SDV_20261016T225252_20261016T225317_005047_0098AA",
-      "acquisitionTimeUtc": "2026-10-16T22:53:05Z",
+      "sceneId": "S1D_IW_GRDH_1SDV_20261215T225250_20261215T225315_005922_00B6DA",
+      "acquisitionTimeUtc": "2026-12-15T22:53:03Z",
       "platform": "sentinel-1d",
       "orbitDirection": "ascending",
       "relativeOrbit": 106,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -72.6779232,
-        18.8083582,
-        -70.0094256,
-        20.739449
+        -72.6775539,
+        18.808344,
+        -70.009076,
+        20.7394206
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261016T225252_20261016T225317_005047_0098AA",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261016T225252_20261016T225317_005047_0098AA/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261215T225250_20261215T225315_005922_00B6DA",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261215T225250_20261215T225315_005922_00B6DA/thumbnail",
       "aoiIds": [
         "latam-HT-18.97--72.30"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1D_IW_GRDH_1SDV_20261004T225252_20261004T225317_004872_009295",
-        "acquisitionTimeUtc": "2026-10-04T22:53:05Z",
+        "sceneId": "S1D_IW_GRDH_1SDV_20261203T225251_20261203T225316_005747_00B0CE",
+        "acquisitionTimeUtc": "2026-12-03T22:53:03Z",
         "platform": "sentinel-1d",
         "orbitDirection": "ascending",
         "relativeOrbit": 106,
         "footprintBbox": [
-          -72.6775356,
-          18.8083702,
-          -70.0094085,
-          20.739462
+          -72.6776598,
+          18.8083287,
+          -70.0088084,
+          20.7394064
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261004T225252_20261004T225317_004872_009295",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261004T225252_20261004T225317_004872_009295/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261203T225251_20261203T225316_005747_00B0CE",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261203T225251_20261203T225316_005747_00B0CE/thumbnail",
         "daysEarlier": 12.0
       }
     },
     {
-      "sceneId": "S1C_IW_GRDH_1SDV_20261015T230031_20261015T230100_009902_013BE8",
-      "acquisitionTimeUtc": "2026-10-15T23:00:46Z",
+      "sceneId": "S1C_IW_GRDH_1SDV_20261214T230029_20261214T230110_010777_01592D",
+      "acquisitionTimeUtc": "2026-12-14T23:00:49Z",
       "platform": "sentinel-1c",
       "orbitDirection": "ascending",
       "relativeOrbit": 4,
       "instrumentMode": "IW",
       "footprintBbox": [
-        -74.5109425,
-        17.4785143,
-        -71.8348668,
-        19.6722502
+        -74.6307952,
+        17.4788052,
+        -71.8353573,
+        20.3673136
       ],
-      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261015T230031_20261015T230100_009902_013BE8",
-      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261015T230031_20261015T230100_009902_013BE8/thumbnail",
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261214T230029_20261214T230110_010777_01592D",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261214T230029_20261214T230110_010777_01592D/thumbnail",
       "aoiIds": [
         "latam-HT-18.97--72.30"
       ],
       "previousSameOrbit": {
-        "sceneId": "S1C_IW_GRDH_1SDV_20261003T230032_20261003T230101_009727_0135F7",
-        "acquisitionTimeUtc": "2026-10-03T23:00:47Z",
+        "sceneId": "S1C_IW_GRDH_1SDV_20261202T230030_20261202T230110_010602_015340",
+        "acquisitionTimeUtc": "2026-12-02T23:00:50Z",
         "platform": "sentinel-1c",
         "orbitDirection": "ascending",
         "relativeOrbit": 4,
         "footprintBbox": [
-          -74.5147802,
-          17.4787283,
-          -71.8387409,
-          19.6723675
+          -74.6304346,
+          17.4789137,
+          -71.8346222,
+          20.367058
         ],
-        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261003T230032_20261003T230101_009727_0135F7",
-        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261003T230032_20261003T230101_009727_0135F7/thumbnail",
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261202T230030_20261202T230110_010602_015340",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261202T230030_20261202T230110_010602_015340/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1C_IW_GRDH_1SDV_20261212T231300_20261212T231325_010748_015831",
+      "acquisitionTimeUtc": "2026-12-12T23:13:13Z",
+      "platform": "sentinel-1c",
+      "orbitDirection": "ascending",
+      "relativeOrbit": 150,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -75.5943574,
+        3.1901535,
+        -73.0875195,
+        5.1641881
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261212T231300_20261212T231325_010748_015831",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261212T231300_20261212T231325_010748_015831/thumbnail",
+      "aoiIds": [
+        "latam-CO-4.60--74.30"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1C_IW_GRDH_1SDV_20261130T231301_20261130T231326_010573_015257",
+        "acquisitionTimeUtc": "2026-11-30T23:13:13Z",
+        "platform": "sentinel-1c",
+        "orbitDirection": "ascending",
+        "relativeOrbit": 150,
+        "footprintBbox": [
+          -75.5942614,
+          3.1901851,
+          -73.0869939,
+          5.1642708
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261130T231301_20261130T231326_010573_015257",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261130T231301_20261130T231326_010573_015257/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1C_IW_GRDH_1SDV_20261212T104634_20261212T104659_010740_0157EF",
+      "acquisitionTimeUtc": "2026-12-12T10:46:46Z",
+      "platform": "sentinel-1c",
+      "orbitDirection": "descending",
+      "relativeOrbit": 142,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -74.9201344,
+        17.8188516,
+        -72.2782299,
+        19.6394602
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261212T104634_20261212T104659_010740_0157EF",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261212T104634_20261212T104659_010740_0157EF/thumbnail",
+      "aoiIds": [
+        "latam-HT-18.97--72.30"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1C_IW_GRDH_1SDV_20261130T104634_20261130T104700_010565_015215",
+        "acquisitionTimeUtc": "2026-11-30T10:46:47Z",
+        "platform": "sentinel-1c",
+        "orbitDirection": "descending",
+        "relativeOrbit": 142,
+        "footprintBbox": [
+          -74.9199104,
+          17.8192348,
+          -72.2780034,
+          19.6394672
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261130T104634_20261130T104700_010565_015215",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261130T104634_20261130T104700_010565_015215/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1D_IW_GRDH_1SDV_20261209T111037_20261209T111054_005827_00B3A7",
+      "acquisitionTimeUtc": "2026-12-09T11:10:46Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "descending",
+      "relativeOrbit": 11,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -80.4016485,
+        21.3950382,
+        -77.8042949,
+        22.697394
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261209T111037_20261209T111054_005827_00B3A7",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261209T111037_20261209T111054_005827_00B3A7/thumbnail",
+      "aoiIds": [
+        "latam-CU-21.50--77.80"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261127T111038_20261127T111103_005652_00AD97",
+        "acquisitionTimeUtc": "2026-11-27T11:10:51Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "descending",
+        "relativeOrbit": 11,
+        "footprintBbox": [
+          -80.497776,
+          20.7689667,
+          -77.8037903,
+          22.697585
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261127T111038_20261127T111103_005652_00AD97",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261127T111038_20261127T111103_005652_00AD97/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1D_IW_GRDH_1SDV_20261208T230045_20261208T230110_005820_00B360",
+      "acquisitionTimeUtc": "2026-12-08T23:00:57Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "ascending",
+      "relativeOrbit": 4,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -74.4889597,
+        17.6322012,
+        -71.8409874,
+        19.5691336
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261208T230045_20261208T230110_005820_00B360",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261208T230045_20261208T230110_005820_00B360/thumbnail",
+      "aoiIds": [
+        "latam-HT-18.97--72.30"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261126T230045_20261126T230110_005645_00AD51",
+        "acquisitionTimeUtc": "2026-11-26T23:00:58Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "ascending",
+        "relativeOrbit": 4,
+        "footprintBbox": [
+          -74.4897459,
+          17.6322081,
+          -71.8413963,
+          19.5691442
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261126T230045_20261126T230110_005645_00AD51",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261126T230045_20261126T230110_005645_00AD51/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1D_IW_GRDH_1SDV_20261208T090046_20261208T090111_005811_00B30F",
+      "acquisitionTimeUtc": "2026-12-08T09:00:58Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "descending",
+      "relativeOrbit": 170,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -53.2067006,
+        -15.5615907,
+        -50.5732344,
+        -13.5339628
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261208T090046_20261208T090111_005811_00B30F",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261208T090046_20261208T090111_005811_00B30F/thumbnail",
+      "aoiIds": [
+        "latam-BR--14.20--51.90"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261126T090046_20261126T090111_005636_00AD01",
+        "acquisitionTimeUtc": "2026-11-26T09:00:59Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "descending",
+        "relativeOrbit": 170,
+        "footprintBbox": [
+          -53.2072192,
+          -15.5614821,
+          -50.5737568,
+          -13.5338571
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261126T090046_20261126T090111_005636_00AD01",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261126T090046_20261126T090111_005636_00AD01/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1C_IW_GRDH_1SDV_20261207T104220_20261207T104245_010667_015561",
+      "acquisitionTimeUtc": "2026-12-07T10:42:33Z",
+      "platform": "sentinel-1c",
+      "orbitDirection": "descending",
+      "relativeOrbit": 69,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -75.7511806,
+        3.204142,
+        -73.2322207,
+        5.1790673
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261207T104220_20261207T104245_010667_015561",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261207T104220_20261207T104245_010667_015561/thumbnail",
+      "aoiIds": [
+        "latam-CO-4.60--74.30"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1C_IW_GRDH_1SDV_20261125T104221_20261125T104246_010492_014F91",
+        "acquisitionTimeUtc": "2026-11-25T10:42:33Z",
+        "platform": "sentinel-1c",
+        "orbitDirection": "descending",
+        "relativeOrbit": 69,
+        "footprintBbox": [
+          -75.7517511,
+          3.2041416,
+          -73.2328691,
+          5.1790058
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261125T104221_20261125T104246_010492_014F91",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261125T104221_20261125T104246_010492_014F91/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1D_IW_GRDH_1SDV_20261206T231801_20261206T231826_005791_00B25D",
+      "acquisitionTimeUtc": "2026-12-06T23:18:14Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "ascending",
+      "relativeOrbit": 150,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -79.218578,
+        20.5870199,
+        -76.527618,
+        22.5156854
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261206T231801_20261206T231826_005791_00B25D",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261206T231801_20261206T231826_005791_00B25D/thumbnail",
+      "aoiIds": [
+        "latam-CU-21.50--77.80"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261124T231802_20261124T231827_005616_00AC51",
+        "acquisitionTimeUtc": "2026-11-24T23:18:14Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "ascending",
+        "relativeOrbit": 150,
+        "footprintBbox": [
+          -79.2187198,
+          20.5870273,
+          -76.5273766,
+          22.515698
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261124T231802_20261124T231827_005616_00AC51",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261124T231802_20261124T231827_005616_00AC51/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1D_IW_GRDH_1SDV_20261206T104647_20261206T104712_005783_00B20F",
+      "acquisitionTimeUtc": "2026-12-06T10:47:00Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "descending",
+      "relativeOrbit": 142,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -74.920049,
+        17.8191735,
+        -72.278525,
+        19.6394024
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261206T104647_20261206T104712_005783_00B20F",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261206T104647_20261206T104712_005783_00B20F/thumbnail",
+      "aoiIds": [
+        "latam-HT-18.97--72.30"
+      ]
+    },
+    {
+      "sceneId": "S1C_IW_GRDH_1SDV_20261204T224038_20261204T224103_010631_01542D",
+      "acquisitionTimeUtc": "2026-12-04T22:40:50Z",
+      "platform": "sentinel-1c",
+      "orbitDirection": "ascending",
+      "relativeOrbit": 33,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -67.7972142,
+        5.1055518,
+        -65.2456914,
+        7.0734333
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261204T224038_20261204T224103_010631_01542D",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261204T224038_20261204T224103_010631_01542D/thumbnail",
+      "aoiIds": [
+        "latam-VE-6.40--66.60"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1C_IW_GRDH_1SDV_20261122T224038_20261122T224103_010456_014E5B",
+        "acquisitionTimeUtc": "2026-11-22T22:40:51Z",
+        "platform": "sentinel-1c",
+        "orbitDirection": "ascending",
+        "relativeOrbit": 33,
+        "footprintBbox": [
+          -67.79731,
+          5.1055317,
+          -65.2461307,
+          7.0734285
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261122T224038_20261122T224103_010456_014E5B",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261122T224038_20261122T224103_010456_014E5B/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1D_IW_GRDH_1SDV_20261204T110228_20261204T110253_005754_00B110",
+      "acquisitionTimeUtc": "2026-12-04T11:02:40Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "descending",
+      "relativeOrbit": 113,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -78.4828814,
+        20.5540212,
+        -75.7928138,
+        22.4823065
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261204T110228_20261204T110253_005754_00B110",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261204T110228_20261204T110253_005754_00B110/thumbnail",
+      "aoiIds": [
+        "latam-CU-21.50--77.80"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261122T110228_20261122T110253_005579_00AAFF",
+        "acquisitionTimeUtc": "2026-11-22T11:02:41Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "descending",
+        "relativeOrbit": 113,
+        "footprintBbox": [
+          -78.4831365,
+          20.5536042,
+          -75.7930749,
+          22.4822696
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261122T110228_20261122T110253_005579_00AAFF",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261122T110228_20261122T110253_005579_00AAFF/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1D_IW_GRDH_1SDV_20261203T225251_20261203T225316_005747_00B0CE",
+      "acquisitionTimeUtc": "2026-12-03T22:53:03Z",
+      "platform": "sentinel-1d",
+      "orbitDirection": "ascending",
+      "relativeOrbit": 106,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -72.6776598,
+        18.8083287,
+        -70.0088084,
+        20.7394064
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261203T225251_20261203T225316_005747_00B0CE",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261203T225251_20261203T225316_005747_00B0CE/thumbnail",
+      "aoiIds": [
+        "latam-HT-18.97--72.30"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1D_IW_GRDH_1SDV_20261121T225252_20261121T225317_005572_00AABC",
+        "acquisitionTimeUtc": "2026-11-21T22:53:04Z",
+        "platform": "sentinel-1d",
+        "orbitDirection": "ascending",
+        "relativeOrbit": 106,
+        "footprintBbox": [
+          -72.6776045,
+          18.808335,
+          -70.0087511,
+          20.7394142
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261121T225252_20261121T225317_005572_00AABC",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20261121T225252_20261121T225317_005572_00AABC/thumbnail",
+        "daysEarlier": 12.0
+      }
+    },
+    {
+      "sceneId": "S1C_IW_GRDH_1SDV_20261202T230030_20261202T230110_010602_015340",
+      "acquisitionTimeUtc": "2026-12-02T23:00:50Z",
+      "platform": "sentinel-1c",
+      "orbitDirection": "ascending",
+      "relativeOrbit": 4,
+      "instrumentMode": "IW",
+      "footprintBbox": [
+        -74.6304346,
+        17.4789137,
+        -71.8346222,
+        20.367058
+      ],
+      "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261202T230030_20261202T230110_010602_015340",
+      "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261202T230030_20261202T230110_010602_015340/thumbnail",
+      "aoiIds": [
+        "latam-HT-18.97--72.30"
+      ],
+      "previousSameOrbit": {
+        "sceneId": "S1C_IW_GRDH_1SDV_20261120T230030_20261120T230100_010427_014D6B",
+        "acquisitionTimeUtc": "2026-11-20T23:00:45Z",
+        "platform": "sentinel-1c",
+        "orbitDirection": "ascending",
+        "relativeOrbit": 4,
+        "footprintBbox": [
+          -74.5115734,
+          17.4792351,
+          -71.8354482,
+          19.672269
+        ],
+        "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261120T230030_20261120T230100_010427_014D6B",
+        "previewUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-1-grd/items/S1C_IW_GRDH_1SDV_20261120T230030_20261120T230100_010427_014D6B/thumbnail",
         "daysEarlier": 12.0
       }
     }

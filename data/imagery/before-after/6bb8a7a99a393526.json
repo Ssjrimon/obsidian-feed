@@ -1,0 +1,55 @@
+{
+  "schema": "obsidian-imagery-before-after-v1",
+  "eventId": "6bb8a7a99a393526",
+  "trendId": "t019-20270101-03",
+  "relatedFeedIds": [],
+  "title": "Tornado in Altadena during Southern California storm",
+  "label": "Confirmed",
+  "eventTimeUtc": "2026-12-31T20:15:00Z",
+  "place": {
+    "name": "Altadena, California, United States",
+    "region": "HOMELAND",
+    "lat": 34.1897,
+    "lon": -118.1312,
+    "bbox": [
+      -118.2,
+      34.15,
+      -118.07,
+      34.23
+    ]
+  },
+  "generatedAt": "2027-01-01T13:28:02Z",
+  "windowDays": 30,
+  "catalog": "earth-search",
+  "collection": "sentinel-2-c1-l2a",
+  "attribution": "Copernicus Sentinel data 2027",
+  "caveats": [
+    "Overhead is not imaging: a scene shows what was overhead and not why.",
+    "Radar change is a lead and not confirmation."
+  ],
+  "selection": {
+    "before": "latest scene with cloud cover at or under 20%",
+    "after": "no scene in window",
+    "cloudCoverPreferencePct": 20.0
+  },
+  "before": {
+    "sceneId": "S2C_T11SLT_20261223T184009_L2A",
+    "date": "2026-12-23",
+    "acquisitionTimeUtc": "2026-12-23T18:45:04Z",
+    "cloudCoverPct": 0.0249,
+    "platform": "sentinel-2c",
+    "mgrsTile": "MGRS-11SLT",
+    "footprintBbox": [
+      -119.173769,
+      33.332776,
+      -117.969386,
+      34.337728
+    ],
+    "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T11SLT_20261223T184009_L2A",
+    "thumbnailUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2C_T11SLT_20261223T184009_L2A/thumbnail"
+  },
+  "after": null,
+  "problems": [
+    "after: no scene in window"
+  ]
+}

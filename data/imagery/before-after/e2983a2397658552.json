@@ -1,0 +1,63 @@
+{
+  "schema": "obsidian-imagery-before-after-v1",
+  "eventId": "e2983a2397658552",
+  "trendId": "t019-20270101-02",
+  "relatedFeedIds": [
+    "e7ffe13cce4287bc",
+    "dd12eee51992319e",
+    "8519a983f239a582",
+    "dfee3b5dd7afa5d2",
+    "c453aedf82fd76c7",
+    "4e023b64455882c8"
+  ],
+  "title": "Israeli strikes in Gaza on New Year's Day",
+  "label": "Confirmed",
+  "eventTimeUtc": "2027-01-01T00:00:00Z",
+  "place": {
+    "name": "Gaza City and Deir al-Balah, Gaza Strip",
+    "region": "ISR-GAZA",
+    "lat": 31.501,
+    "lon": 34.466,
+    "bbox": [
+      34.4,
+      31.25,
+      34.56,
+      31.57
+    ]
+  },
+  "generatedAt": "2027-01-01T13:28:02Z",
+  "windowDays": 30,
+  "catalog": "earth-search",
+  "collection": "sentinel-2-c1-l2a",
+  "attribution": "Copernicus Sentinel data 2027",
+  "caveats": [
+    "Overhead is not imaging: a scene shows what was overhead and not why.",
+    "Radar change is a lead and not confirmation."
+  ],
+  "selection": {
+    "before": "latest scene with cloud cover at or under 20%",
+    "after": "no scene in window",
+    "cloudCoverPreferencePct": 20.0
+  },
+  "before": {
+    "sceneId": "S2B_T36SXA_20261225T082713_L2A",
+    "date": "2026-12-25",
+    "acquisitionTimeUtc": "2026-12-25T08:31:19Z",
+    "cloudCoverPct": 0.0106,
+    "platform": "sentinel-2b",
+    "mgrsTile": "MGRS-36SXA",
+    "footprintBbox": [
+      34.053487,
+      31.527683,
+      35.233542,
+      32.532838
+    ],
+    "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T36SXA_20261225T082713_L2A",
+    "thumbnailUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T36SXA_20261225T082713_L2A/thumbnail"
+  },
+  "after": null,
+  "notes": "Event time is an approximate start of 1 January 2027; reports describe overnight strikes.",
+  "problems": [
+    "after: no scene in window"
+  ]
+}

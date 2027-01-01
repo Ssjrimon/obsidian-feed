@@ -64,95 +64,61 @@ CAVEATS = [
 # Confirmed T-019 places only. Coordinates are public place locations, not
 # the feed's country-centroid geocoding (which can land on the wrong country
 # when a title names the attacker). No Jordan/Amman-specific places.
-CONFIRMED_EVENTS = [
-    {
-        "id": "0034dd6a83af6560",
-        "relatedFeedIds": ["33e823f244855f31", "b49f0d78d90bebd5"],
-        "trendId": "t019-01",
-        "title": "Winter storm floods Gaza displacement camps",
-        "eventTimeUtc": "2026-11-06T16:00:00Z",
-        "region": "ISR-GAZA",
-        "placeName": "Gaza Strip (Deir al-Balah, Gaza City, Khan Younis)",
-        "lat": 31.417,
-        "lon": 34.352,
-        "bbox": [34.22, 31.22, 34.57, 31.59],
-    },
-    {
-        "id": "899a4f48ee899435",
-        "relatedFeedIds": ["1f7ae82ec81cf6bd", "6fff2dc8d4b7168a"],
-        "trendId": "t019-02",
-        "title": "Israeli strike hits Nasser Hospital surgical building in Khan Younis",
-        "eventTimeUtc": "2026-11-11T22:39:00Z",
-        "region": "ISR-GAZA",
-        "placeName": "Nasser Medical Complex, Khan Younis, Gaza Strip",
-        "lat": 31.346,
-        "lon": 34.306,
-        "bbox": [34.26, 31.31, 34.35, 31.38],
-    },
-    {
-        "id": "1056ac62ed5eeedc",
-        "relatedFeedIds": ["5f84e7011e0d5d0b"],
-        "trendId": "t019-03",
-        "title": "Russian strikes hit residential buildings in Zaporizhzhia",
-        "eventTimeUtc": "2026-11-13T08:00:00Z",
-        "region": "UKR-RUS",
-        "placeName": "Zaporizhzhia, Ukraine (Kosmichnyi district)",
-        "lat": 47.839,
-        "lon": 35.140,
-        "bbox": [35.05, 47.76, 35.24, 47.92],
-    },
-    {
-        "id": "b90f4c650f0d016b",
-        "relatedFeedIds": ["0106bfb322a6e13a"],
-        "trendId": "t019-04",
-        "title": "Russian drone hits a hospital in central Kyiv",
-        "eventTimeUtc": "2026-11-13T01:00:00Z",
-        "region": "UKR-RUS",
-        "placeName": "National Institute of Traumatology and Orthopedics, Shevchenkivskyi, Kyiv",
-        "lat": 50.454,
-        "lon": 30.505,
-        "bbox": [30.45, 50.42, 30.56, 50.49],
-    },
-    {
-        "id": "c28921558a06ad25",
-        "relatedFeedIds": ["d40215120166dd71"],
-        "trendId": "t019-05",
-        "title": "Houthi forces tighten the siege of Taiz, Yemen",
-        "eventTimeUtc": "2026-10-18T00:00:00Z",
-        "region": "RED SEA",
-        "placeName": "Taiz (Taizz), Yemen",
-        "lat": 13.579,
-        "lon": 44.022,
-        "bbox": [43.95, 13.52, 44.09, 13.64],
-    },
-    {
-        "id": "7c87c9ad239a32ee",
-        "relatedFeedIds": ["3ee7bbecae4ab828", "54414d74aa25a198"],
-        "trendId": "t019-06",
-        "title": "Ukrainian drone hits a Russian warship in the Gulf of Finland",
-        "eventTimeUtc": "2026-11-11T03:30:00Z",
-        # Feed items for this event landed in both EUROPE and UKR-RUS.
-        "region": "EUROPE",
-        "alsoRegions": ["UKR-RUS"],
-        "placeName": "Gulf of Finland, near Gogland Island",
-        "lat": 60.058,
-        "lon": 26.993,
-        "bbox": [26.70, 59.90, 27.30, 60.20],
-    },
-    {
-        "id": "90d68d3e1c85699c",
-        "relatedFeedIds": ["fbca691f68dfed3e"],
-        "trendId": "t019-07",
-        "title": "Bundibugyo Ebola outbreak in the Democratic Republic of the Congo",
-        "eventTimeUtc": "2026-11-11T00:00:00Z",
-        "region": "AFRICA",
-        "placeName": "Bunia, Ituri province, Democratic Republic of the Congo (WHO-described epicentre)",
-        "lat": 1.560,
-        "lon": 30.252,
-        "bbox": [30.15, 1.46, 30.35, 1.66],
-        "notes": "Ongoing outbreak across eight provinces; Ituri is the epicentre cited by WHO. Imagery is a place snapshot, not a case map.",
-    },
-]
+CONFIRMED_EVENTS = [{'id': '926fefab1987f36e',
+  'relatedFeedIds': ['87786abad52e7d28'],
+  'trendId': 't019-20270101-01',
+  'title': 'Flash floods in Parigi Moutong, Central Sulawesi',
+  'eventTimeUtc': '2026-12-31T06:00:00Z',
+  'region': 'INDOPAC',
+  'placeName': 'Parigi Moutong, Central Sulawesi, Indonesia',
+  'lat': 0.02,
+  'lon': 120.0,
+  'bbox': [119.5, -0.4, 120.5, 0.45],
+  'notes': 'Approximate area of Parigi Moutong regency; public-place coordinates are approximate.'},
+ {'id': 'e2983a2397658552',
+  'relatedFeedIds': ['e7ffe13cce4287bc',
+                     'dd12eee51992319e',
+                     '8519a983f239a582',
+                     'dfee3b5dd7afa5d2',
+                     'c453aedf82fd76c7',
+                     '4e023b64455882c8'],
+  'trendId': 't019-20270101-02',
+  'title': "Israeli strikes in Gaza on New Year's Day",
+  'eventTimeUtc': '2027-01-01T00:00:00Z',
+  'region': 'ISR-GAZA',
+  'placeName': 'Gaza City and Deir al-Balah, Gaza Strip',
+  'lat': 31.501,
+  'lon': 34.466,
+  'bbox': [34.4, 31.25, 34.56, 31.57],
+  'notes': 'Event time is an approximate start of 1 January 2027; reports describe overnight '
+           'strikes.'},
+ {'id': '6bb8a7a99a393526',
+  'relatedFeedIds': [],
+  'trendId': 't019-20270101-03',
+  'title': 'Tornado in Altadena during Southern California storm',
+  'eventTimeUtc': '2026-12-31T20:15:00Z',
+  'region': 'HOMELAND',
+  'placeName': 'Altadena, California, United States',
+  'lat': 34.1897,
+  'lon': -118.1312,
+  'bbox': [-118.2, 34.15, -118.07, 34.23]},
+ {'id': '8ec20076bc05936c',
+  'relatedFeedIds': ['4bca80832b735d9a',
+                     'ace04f13458fa27c',
+                     '4400910a2cdfa234',
+                     'b3a75bee6287d8af',
+                     'f7f3caf84561261f',
+                     'e7c34237fd9b3c86'],
+  'trendId': 't019-20270101-04',
+  'title': 'Drone attack on a hotel in Gedaref',
+  'eventTimeUtc': '2026-12-30T22:00:00Z',
+  'region': 'AFRICA',
+  'placeName': 'Gedaref, eastern Sudan',
+  'lat': 14.0349,
+  'lon': 35.3834,
+  'bbox': [35.28, 13.93, 35.48, 14.13],
+  'notes': 'Event time is approximate; the attack was reported before 00:40 UTC on 31 December '
+           '2026.'}]
 
 SESSION = requests.Session()
 SESSION.headers.update(UA)
@@ -788,6 +754,18 @@ def main():
         path = os.path.join(OUT_S1, f"{region_slug(region)}.json")
         write_json(path, doc)
         region_stats.append((region, doc["passCount"], doc["pairedPassCount"], doc.get("problems") or []))
+
+    # The before/after directory describes only the current confirmed events.
+    current = {f"{event['id']}.json" for event in CONFIRMED_EVENTS}
+    for filename in os.listdir(OUT_BA):
+        if filename.endswith(".json") and filename not in current:
+            os.remove(os.path.join(OUT_BA, filename))
+
+    # Remove regional catalogs left over from earlier runs with no current watch points.
+    current_regions = {f"{region_slug(region)}.json" for region in aois_by_region}
+    for filename in os.listdir(OUT_S1):
+        if filename.endswith(".json") and filename not in current_regions:
+            os.remove(os.path.join(OUT_S1, filename))
 
     event_stats = []
     for event in CONFIRMED_EVENTS:

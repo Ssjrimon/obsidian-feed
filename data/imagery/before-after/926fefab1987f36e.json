@@ -1,0 +1,58 @@
+{
+  "schema": "obsidian-imagery-before-after-v1",
+  "eventId": "926fefab1987f36e",
+  "trendId": "t019-20270101-01",
+  "relatedFeedIds": [
+    "87786abad52e7d28"
+  ],
+  "title": "Flash floods in Parigi Moutong, Central Sulawesi",
+  "label": "Confirmed",
+  "eventTimeUtc": "2026-12-31T06:00:00Z",
+  "place": {
+    "name": "Parigi Moutong, Central Sulawesi, Indonesia",
+    "region": "INDOPAC",
+    "lat": 0.02,
+    "lon": 120.0,
+    "bbox": [
+      119.5,
+      -0.4,
+      120.5,
+      0.45
+    ]
+  },
+  "generatedAt": "2027-01-01T13:28:02Z",
+  "windowDays": 30,
+  "catalog": "earth-search",
+  "collection": "sentinel-2-c1-l2a",
+  "attribution": "Copernicus Sentinel data 2027",
+  "caveats": [
+    "Overhead is not imaging: a scene shows what was overhead and not why.",
+    "Radar change is a lead and not confirmation."
+  ],
+  "selection": {
+    "before": "latest scene with cloud cover at or under 20%",
+    "after": "no scene in window",
+    "cloudCoverPreferencePct": 20.0
+  },
+  "before": {
+    "sceneId": "S2B_T50NRF_20261204T022327_L2A",
+    "date": "2026-12-04",
+    "acquisitionTimeUtc": "2026-12-04T02:27:39Z",
+    "cloudCoverPct": 14.9918,
+    "platform": "sentinel-2b",
+    "mgrsTile": "MGRS-50NRF",
+    "footprintBbox": [
+      119.694856,
+      -0.088375,
+      120.680485,
+      0.903895
+    ],
+    "stacItemUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T50NRF_20261204T022327_L2A",
+    "thumbnailUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a/items/S2B_T50NRF_20261204T022327_L2A/thumbnail"
+  },
+  "after": null,
+  "notes": "Approximate area of Parigi Moutong regency; public-place coordinates are approximate.",
+  "problems": [
+    "after: no scene in window"
+  ]
+}
